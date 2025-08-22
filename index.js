@@ -27,7 +27,7 @@ if (process.env.RENDER_URL) {
         } catch (e) {
             console.error("Keep-alive ping failed!", e.message);
         }
-    }, 1000)
+    }, 1000*14*60)
 }
 
 app.listen(process.env.PORT, () => {
